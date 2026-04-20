@@ -2,7 +2,7 @@ const {
   GoogleGenerativeAI,
 } = require("@google/generative-ai");
 
-const apiKey = process.env.NEXT_PUBLIC_GEMINI_API_KEY || "AIzaSyCDBIHS7GBD7TYaA-FLJ11694bZ3VVBM-8";
+const apiKey = process.env.NEXT_PUBLIC_GEMINI_API_KEY;
 const genAI = new GoogleGenerativeAI(apiKey);
 
 const model = genAI.getGenerativeModel({
